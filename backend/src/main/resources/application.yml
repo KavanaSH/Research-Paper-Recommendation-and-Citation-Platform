@@ -3,7 +3,7 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/rag_platform
+    url: jdbc:postgresql://localhost:5433/rag_platform
     username: rag_user
     password: rag_pass
   jpa:
@@ -22,7 +22,7 @@ spring:
 app:
   security:
     jwt:
-      # IMPORTANT: for demo only. For production, set via environment variable and rotate.
+      # IMPORTANT: for demo oanly. For production, set via environment variable and rotate.
       secret: "change-me-to-a-long-random-secret-change-me-to-a-long-random-secret"
       issuer: "rag-platform"
       accessTokenMinutes: 60
